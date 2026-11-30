@@ -12,5 +12,13 @@ int main()
         int annee;
     } Date;
 
+    typedef struct {
+        char nom[50];
+        char prenom[50];
+        Date dateEmbauche;
+        Date datePriseFonction;
+    } Employe;
+
+
 }
 
