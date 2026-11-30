@@ -4,8 +4,9 @@
 #include <iostream>
 using namespace std;
 
-int main()
-{
+
+#include <stdio.h>
+
     typedef struct {
         int jour;
         int mois;
@@ -19,6 +20,18 @@ int main()
         Date datePriseFonction;
     } Employe;
 
+    int main() {
+        // Déclaration et initialisation directe
+        Employe emp1 = {
+            "Dupont",
+            "Jean",
+            {15, 3, 2022},
+            {1, 4, 2022}
+        };
 
-}
+        printf("Test initialisation : %s %s\n", emp1.prenom, emp1.nom);
+        return 0;
+    }
+
+
 
