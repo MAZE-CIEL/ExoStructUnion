@@ -56,6 +56,18 @@ int main()
     SCasier tabCasier[9] ;
     tabCasier[0] = c1;
    
-    return 0;
+
+    cout << "Taille de char :" << sizeof(char) << endl;
+    cout << "Taille de int :" << sizeof(int) << endl;
+    cout << "Taille de float:" << sizeof(float) << endl;
+    cout << "Taille de SPalette :" << sizeof(SPalette) << endl;
+    cout << "Taille de SRouleau :" << sizeof(SRouleau) << endl;
+    cout << "Taille de UContenu :" << sizeof(UContenu) << endl;
+    cout << "Taille de SCasier :" << sizeof(SCasier) << endl;
+    cout << "Taille de tabCasier :" << sizeof(tabCasier) << endl;
+
+
+
+    return EXIT_SUCCESS;
 }
 
