@@ -1,14 +1,18 @@
 // Transgerbeur.cpp
 
 #include <iostream>
+#include <cstring>
+
 using namespace std;
 
 enum EEtat { vide, palette, rouleau };
 
 struct SPalette {
     int poids;
-    char* Reference;
+    char Reference[20];
 };
+
+
 
 struct SRouleau {
     float longueur;
@@ -21,28 +25,37 @@ union UContenu {
 };
 
 struct SCasier {
-    int px;
-    int py;
+    int px, py;
     EEtat etat;
     UContenu contenu;
 };
 
 int main()
 {
-    int px;
-    int py;
-    int poids;
-    char* Reference;
-    float longueur;
-    int numero;
+    SRouleau ro1 = { 10.5f, 552 };
 
-    EEtat etat;
-    SPalette paletteCasier;
-    SRouleau rouleauCasier;
-    UContenu contenu;
-    SCasier casier;
-    SCasier tabCasier[9];
+    SPalette pa1;
+    pa1.poids = 101;
+    strcpy_s(pa1.Reference, 20, "ref1");
 
-    cout << "Hello World!\n";
+    EEtat etatC1 = EEtat::vide;
+
+    UContenu cont = { pa1 };
+    cont.rouleauCasier = ro1;
+
+    SCasier c1;
+    c1.contenu = cont;
+    c1.etat = rouleau;
+    c1.px = 2;
+    c1.py = 3;
+
+    c1.contenu.rouleauCasier.numero = 322;
+
+    SCasier c2 = { 2,3,palette, {20.5,"ref2"} };
+
+    SCasier tabCasier[9] ;
+    tabCasier[0] = c1;
+   
     return 0;
 }
+
