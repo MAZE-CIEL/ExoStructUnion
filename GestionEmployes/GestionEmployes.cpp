@@ -6,6 +6,11 @@ using namespace std;
 
 int main()
 {
-   cout << "Hello World!\n";
+    typedef struct {
+        int jour;
+        int mois;
+        int annee;
+    } Date;
+
 }
 
