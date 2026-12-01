@@ -33,5 +33,26 @@ using namespace std;
         return 0;
     }
 
+    void saisirEmploye(Employe* e) {
+        cout << "Nom : ";
+        cin >> e->nom;
 
+        cout << "Prenom : ";
+        cin >> e->prenom;
+
+        cout << "Date d'embauche (JJ MM AAAA) : ";
+        cin >> e->dateEmbauche.jour >> e->dateEmbauche.mois >> e->dateEmbauche.annee;
+
+        cout << "Date de prise de fonction (JJ MM AAAA) : ";
+        cin >> e->datePriseFonction.jour >> e->datePriseFonction.mois >> e->datePriseFonction.annee;
+    }
+
+
+    void afficherEmploye(Employe e) {
+        cout << "\n--- Fiche Employe ---" << endl;
+        cout << "Nom : " << e.nom << endl;
+        cout << "Prenom : " << e.prenom << endl;
+        cout << "Date d'embauche : " << e.dateEmbauche.jour << "/" << e.dateEmbauche.mois << "/" << e.dateEmbauche.annee << endl;
+        cout << "Prise de fonction : " << e.datePriseFonction.jour << "/" << e.datePriseFonction.mois << "/" << e.datePriseFonction.annee << endl;
+    }
 
